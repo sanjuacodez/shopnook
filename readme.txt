@@ -13,9 +13,9 @@ Shoppable images and shop the look for WooCommerce, Easy Digital Downloads and S
 
 == Description ==
 
-Created by [Sanjay Shankar](https://sanjayshankar.me).
-
 Shopnook is a shoppable images plugin for **WooCommerce**, **Easy Digital Downloads (EDD)** and **SureCart**. Add product hotspots (product tags) to any photo, build "shop the look" lookbooks, and turn galleries into shoppable Instagram-style feeds, all with the WordPress blocks you already use.
+
+Created by [Sanjay Shankar](https://sanjayshankar.me).
 
 Shopnook turns the photos in your posts and pages into shoppable images. Switch on "Shoppable image" on any Image block, click the photo to drop pins, and pick a product from your store for each. Visitors tap a pin to see the product, add it to the cart without leaving the page, or open the product page.
 
