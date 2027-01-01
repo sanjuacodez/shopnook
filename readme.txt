@@ -3,15 +3,17 @@ Contributors: sanju-shankar
 Donate link: https://buymeacoffee.com/sanjayshankar
 Tags: shoppable images, shop the look, woocommerce, easy digital downloads, surecart
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Shoppable images and shop the look for WooCommerce, Easy Digital Downloads and SureCart. Tag products on photos and galleries. Track sales.
 
 == Description ==
+
+Created by [Sanjay Shankar](https://sanjayshankar.me).
 
 Shopnook is a shoppable images plugin for **WooCommerce**, **Easy Digital Downloads (EDD)** and **SureCart**. Add product hotspots (product tags) to any photo, build "shop the look" lookbooks, and turn galleries into shoppable Instagram-style feeds, all with the WordPress blocks you already use.
 
@@ -331,6 +333,10 @@ By default, deleting the plugin keeps your data in case you reinstall. Switch on
 13. Settings: display modes, phone behaviour and product card fields.
 
 == Changelog ==
+
+= 1.1.1 =
+* Tested with WordPress 7.2 and current PHP versions.
+* Tested with WooCommerce 11.4.
 
 = 1.1.0 =
 * New: Easy Digital Downloads support. Tag downloads on images and galleries, add them to the cart from the card, and see their sales in the dashboard. Refunds are taken back out.

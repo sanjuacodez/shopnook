@@ -3,7 +3,7 @@
  * Plugin Name:       Shopnook – Shoppable Images for WooCommerce, EDD & SureCart
  * Plugin URI:        https://github.com/sanjuacodez/shopnook
  * Description:       Shoppable images and shop the look for WooCommerce, Easy Digital Downloads and SureCart. Tag products on any image or gallery in the block editor. Pins open product cards with add to cart, galleries get Instagram, masonry and stories layouts, and an analytics dashboard shows views, clicks and the sales they bring.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Sanjay Shankar
@@ -13,14 +13,14 @@
  * Text Domain:       shopnook-shoppable-images
  * Domain Path:       /languages
  * WC requires at least: 8.0
- * WC tested up to:   11.2
+ * WC tested up to:   11.4
  *
  * @package Shopnook
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SHOPNOOK_VERSION', '1.1.0' );
+define( 'SHOPNOOK_VERSION', '1.1.1' );
 define( 'SHOPNOOK_DB_VERSION', '1' );
 define( 'SHOPNOOK_FILE', __FILE__ );
 define( 'SHOPNOOK_PATH', plugin_dir_path( __FILE__ ) );
